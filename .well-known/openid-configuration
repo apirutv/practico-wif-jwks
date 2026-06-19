@@ -1,0 +1,7 @@
+{
+  "issuer": "https://apirutv.github.io/practico-wif-jwks",
+  "jwks_uri": "https://apirutv.github.io/practico-wif-jwks/jwks.json",
+  "response_types_supported": ["id_token"],
+  "subject_types_supported": ["public"],
+  "id_token_signing_alg_values_supported": ["RS256"]
+}
